@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm DianaAlexanderUK57 🛰️
 
-<!--
-**DianaAlexanderUK57/DianaAlexanderUK57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · PHP
 
-Here are some ideas to get you started:
+> Hey all! Creative coder — camping & skateboarding — JavaScript & Node.js — Italian & Greek speaker 📷 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm up to
+
+- 🔨 Building a side project that keeps growing
+- 📚 Learning Scala and R
+- 🧪 Exploring performance
+
+### Who am I
+
+- 🌱 Learning Bulgarian and Swedish
+- 🔭 Currently building a small CLI tool
+- 🗣️ Native English, fluent Indonesian
+
+### Things I'm into
+
+- Python
+- performance
+
+### Off-screen
+
+- Enjoys puzzles
+- Collecting hobbies faster than time
+
+_Always happy to talk shop._
